@@ -85,6 +85,9 @@ export function Sidebar() {
                         <LogOut className="h-4 w-4" />
                     </button>
                 </div>
+                <div className="mt-4 text-center">
+                    <p className="text-[10px] text-slate-600">Copyright © 2025 Sandaru Abey</p>
+                </div>
             </div>
         </div>
     );
